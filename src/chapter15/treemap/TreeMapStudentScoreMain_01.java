@@ -23,7 +23,6 @@ public class TreeMapStudentScoreMain_01 {
 		//특정 학생 조회
 		String studentName = "Bob";
 		System.out.println("\n"+studentName+"의 성적"+studentScore.get(studentName));
-		
 	}
 
 }
